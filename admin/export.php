@@ -31,7 +31,7 @@ while ($row = $stmt->fetch()) {
     // Phone is stored as digits only (country code first), so it is safe in spreadsheets
     fputcsv($out, [
         $row['id'], $row['created_at'], $row['full_name'], $row['email'],
-        $row['phone'], $row['country'], $row['course'], $row['status'], $row['message'],
+                '="' . $row['phone'] . '"', $row['country'], $row['course'], $row['status'], $row['message'],
     ]);
 }
 fclose($out);
