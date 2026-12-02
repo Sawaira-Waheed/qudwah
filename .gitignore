@@ -1,0 +1,13 @@
+# Secrets: database password GitHub par kabhi nahi jana chahiye
+api/config.php
+
+# Windows / Visual Studio junk
+.vs/
+bin/
+obj/
+Thumbs.db
+.DS_Store
+
+# Editor
+.vscode/
+*.log
